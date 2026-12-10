@@ -35,3 +35,8 @@ jobs:
         with:
           name: build-log
           path: proj/ReallyVisual-1.21.11/build.log
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: mod-jar
+          path: proj/ReallyVisual-1.21.11/build/libs/*.jar
